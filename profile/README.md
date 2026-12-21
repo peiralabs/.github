@@ -4,7 +4,16 @@ Tools for people who run their own servers. Honest scope, no telemetry, no
 lock-in — built against a real home lab and released only when they're good
 enough to hand to someone else.
 
-Everything is at **[peira.dev](https://peira.dev)**.
+Everything is at **[peira.dev](https://peira.dev)** and
+**[peiralabs.com](https://peiralabs.com)**.
+
+## Product
+
+- **[Peira Baseline](https://peiralabs.com/work/baseline/)** (paid) — a tested
+  guide and OpenTofu plus Ansible code that take two to four used mini PCs to a
+  Proxmox VE 9 cluster you can rebuild from its record. Version 1.1, tested on
+  Proxmox VE 9.3. The repository is private; buyers of the Complete and
+  Commercial editions get read access.
 
 ## Projects
 
